@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# This is used to connect to my school server
+ip_address="54.160.68.190"
+username="ubuntu"
+private_key="~/.ssh/school"
+
+ssh -i "$private_key" "$username"@"$ip_address"
