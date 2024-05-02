@@ -47,5 +47,5 @@ frontend theatomhub-frontend-https
 
 backend theatomhub-backend
         balance roundrobin
-        server 151666-web-01 54.237.55.58:80 check
-        server 151666-web-02 35.153.50.103:80 check
+        server 530483-web-01 54.237.55.58:80 check
+        server 530483-web-02 35.153.50.103:80 check
