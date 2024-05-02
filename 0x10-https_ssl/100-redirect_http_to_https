@@ -41,7 +41,7 @@ frontend theatomhub-frontend
         default_backend theatomhub-backend
 
 frontend theatomhub-frontend-https
-        bind *:443 ssl crt /etc/haproxy/certs/theatomhub.tech.pem
+        bind *:443 ssl crt /etc/haproxy/certs/www.theatomhub.tech.pem
         http-request set-header X-Forwarded-Proto https
         default_backend theatomhub-backend
 
