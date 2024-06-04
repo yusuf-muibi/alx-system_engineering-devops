@@ -21,6 +21,7 @@ def number_of_subscribers(subreddit):
     
     if response.status_code == 200:
         data = response.json()
-        return data['data']['subscribers']
+        subscribers = data['data']['subscribers']
+        return subscribers
     else:
         return 0
