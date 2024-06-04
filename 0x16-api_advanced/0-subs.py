@@ -6,15 +6,7 @@ Script that queries subscribers on a given Reddit subreddit.
 import requests
 
 def number_of_subscribers(subreddit):
-    """
-    Queries the Reddit API and returns the number of subscribers for a given subreddit.
-    
-    Args:
-    subreddit (str): The name of the subreddit.
-    
-    Returns:
-    int: Number of subscribers if valid subreddit, otherwise 0.
-    """
+    """Queries the Reddit API and returns the number of subscribers for a given subreddit."""
     url = "https://www.reddit.com/r/{}/about.json".format(subreddit)
     headers = {"User-Agent": "Mozilla/5.0"}
     response = requests.get(url, headers=headers, allow_redirects=False)
