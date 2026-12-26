@@ -43,7 +43,7 @@ Each folder holds one project. Run a solution with `bash <script>` from inside i
 
 ## Notes
 
-This repository is my coursework. The task descriptions belong to ALX, so only my solutions are kept here.
+The task descriptions belong to ALX and are not kept here.
 
 ## Author
 
